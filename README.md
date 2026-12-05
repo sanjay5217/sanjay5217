@@ -1,4 +1,4 @@
-my name is Sanjay. i'm a third year from uoft doing both cs and math. i enjoy building **system projects** and occasionally **full-stack applications**.
+my name is Sanjay. i'm a third year from uoft doing cs spec and math minor. i enjoy building **system projects** and occasionally **full-stack applications**.
 
 <!-- <br> 
 <br>
